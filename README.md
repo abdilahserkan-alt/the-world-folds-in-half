@@ -1,5 +1,9 @@
 # THE WORLD FOLDS IN HALF
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/abdilahserkan-alt/the-world-folds-in-half/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/abdilahserkan-alt/the-world-folds-in-half/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
 carry spring across the seam — 12 quests · 9 landmarks · 48 seeds · 2 seasons · 1 fold
 
 An original open-world game for the make.fun "best open world game" bounty.
